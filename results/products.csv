@@ -1,0 +1,16 @@
+rank,name,category,units,revenue,gross_margin_pct,revenue_share_pct
+1,Electronics item 02,Electronics,5348,27595680.0,52.1,23.33
+2,Electronics item 06,Electronics,649,15147660.0,24.1,12.8
+3,Electronics item 07,Electronics,611,7802470.0,37.2,6.6
+4,Electronics item 01,Electronics,550,7282000.0,29.8,6.16
+5,Electronics item 03,Electronics,350,5876500.0,40.8,4.97
+6,Electronics item 04,Electronics,502,5356340.0,47.9,4.53
+7,Electronics item 08,Electronics,349,4777810.0,17.6,4.04
+8,Home & Kitchen item 03,Home & Kitchen,848,4664000.0,33.8,3.94
+9,Sports item 06,Sports,646,3947060.0,43.8,3.34
+10,Toys item 01,Toys,3069,3283830.0,28.2,2.78
+11,Home & Kitchen item 12,Home & Kitchen,484,2632960.0,27.5,2.23
+12,Sports item 03,Sports,1242,2161080.0,22.1,1.83
+13,Home & Kitchen item 11,Home & Kitchen,724,2019960.0,43.0,1.71
+14,Sports item 01,Sports,435,1883550.0,27.2,1.59
+15,Home & Kitchen item 02,Home & Kitchen,1615,1405050.0,29.8,1.19
